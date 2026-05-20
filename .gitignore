@@ -1,0 +1,22 @@
+# ── Datos generados por extraer_datos.R — NO subir al repo ────────────────────
+data/data_acueducto_final.gpkg
+data/data_acueducto_final.csv
+
+# ── Archivos fuente pesados — descargar manualmente (ver README) ───────────────
+data/*.shp
+data/*.dbf
+data/*.prj
+data/*.shx
+data/*.cpg
+data/*.sbn
+data/*.sbx
+
+# ── R ─────────────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Sistema operativo ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
